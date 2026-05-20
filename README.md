@@ -1,6 +1,8 @@
 # PoC E-commerce & Logistique San Diego
 
-Monorepo : backoffice Next.js, API Express, base PostgreSQL (Prisma), recherche vectorielle (OpenAI + Pinecone).
+> **PoC d’interconnexion logistique** entre boutique en ligne et entrepôts (hub San Diego) : stocks multi-sites, prévisions de demande par IA et recherche sémantique (RAG) sur la documentation technique.
+
+Monorepo **Next.js** (backoffice) · **Express** (API) · **PostgreSQL / Prisma** · **OpenAI** · **Pinecone** · **Docker**
 
 ## Structure
 
